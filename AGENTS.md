@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio content
+- All visible portfolio text lives in src/content/portfolio.ts; unverified items carry `placeholder: true` so the page marks them. Why: the owner replaces placeholders in one place without touching layout.
