@@ -1,3 +1,5 @@
+import photoAsset from "@/assets/vedant-photo.jpg.asset.json";
+
 // All the text shown on the portfolio lives here.
 // Anything with `placeholder: true` (or wrapped in [square brackets]) is not in the
 // résumé or LinkedIn profile and should be replaced with real details.
@@ -15,8 +17,8 @@ export const profile = {
   github: "https://github.com/dnadgevedant5-cell",
   githubLabel: "github.com/dnadgevedant5-cell",
   role: "Full Stack Developer",
-  // Web address of your photo. While this is null the page shows a marked placeholder.
-  photo: null as string | null,
+  // Your photo. Set this to null to show a marked placeholder instead.
+  photo: photoAsset.url as string | null,
 };
 
 export const hero = {

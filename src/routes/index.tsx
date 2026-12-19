@@ -181,14 +181,14 @@ function LocalTime() {
 }
 
 function PhotoCard() {
-  const chipPositions = ["top-5 left-5", "top-10 right-5", "bottom-24 left-5", "bottom-28 right-5"];
+  const chipPositions = ["top-3 left-3", "top-8 right-3", "bottom-4 left-3", "bottom-12 right-3"];
 
   return (
     <div className="mx-auto w-full max-w-sm rounded-[2rem] border border-border bg-surface p-4 shadow-card">
       <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem]">
         <span
           aria-hidden
-          className="absolute inset-x-0 top-[18%] text-center text-[5.5rem] leading-none font-bold tracking-tighter text-primary/20 uppercase select-none"
+          className="absolute inset-x-0 top-[11%] text-center font-accent text-[4.4rem] leading-none whitespace-nowrap font-black tracking-tight text-primary/25 uppercase select-none"
         >
           {firstName}
         </span>
@@ -197,12 +197,14 @@ function PhotoCard() {
             src={profile.photo}
             alt={`Portrait of ${profile.name}`}
             fetchPriority="high"
-            className="absolute inset-0 size-full object-cover object-top"
+            width={1372}
+            height={1200}
+            className="absolute inset-x-0 top-[27%] bottom-0 h-[73%] w-full rounded-[1.25rem] object-cover"
           />
         ) : (
           <div
             data-placeholder
-            className="absolute inset-x-6 top-[38%] bottom-20 flex flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-placeholder-border bg-placeholder px-4 text-center text-placeholder-foreground"
+            className="absolute inset-x-0 top-[27%] bottom-0 flex flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-placeholder-border bg-placeholder px-4 text-center text-placeholder-foreground"
           >
             <ImagePlus className="size-6" />
             <p className="text-sm font-medium">[Your photo goes here]</p>
@@ -235,10 +237,6 @@ function PhotoCard() {
 function Hero() {
   return (
     <section id="top" className="relative scroll-mt-28 overflow-hidden">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -top-40 right-[-10%] size-[34rem] rounded-full bg-hero-glow blur-3xl"
-      />
       <div className={cn(container, "relative pt-14 pb-20 md:pt-20 md:pb-28")}>
         <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-16">
           <div className="min-w-0">
@@ -260,7 +258,7 @@ function Hero() {
               <p className="mt-8 font-mono text-sm tracking-wider text-muted-foreground uppercase">
                 {profile.name} — {profile.role}
               </p>
-              <h1 className="mt-3 text-5xl leading-[1.02] font-semibold tracking-tight text-foreground sm:text-6xl md:text-7xl">
+              <h1 className="mt-3 text-5xl leading-[1.02] font-bold tracking-tight text-foreground sm:text-6xl md:text-7xl">
                 {hero.titleLead}
                 <br />
                 <em className="font-accent font-normal text-primary">{hero.titleAccent}</em>
