@@ -1,4 +1,4 @@
-import photoAsset from "@/assets/vedant-cutout.png.asset.json";
+import photoAsset from "@/assets/vedant-silhouette.png.asset.json";
 
 // All the text shown on the portfolio lives here.
 // Anything with `placeholder: true` (or wrapped in [square brackets]) is not in the

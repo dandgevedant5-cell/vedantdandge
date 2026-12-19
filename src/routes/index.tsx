@@ -185,10 +185,10 @@ function PhotoCard() {
 
   return (
     <div className="mx-auto w-full max-w-sm rounded-[2rem] border border-border bg-surface p-4 shadow-card">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem]">
+      <div className="relative aspect-[4/5] overflow-clip rounded-[1.5rem] bg-foreground">
         <span
           aria-hidden
-          className="absolute inset-x-0 top-[11%] text-center font-accent text-[4.4rem] leading-none whitespace-nowrap font-black tracking-tight text-primary/40 uppercase select-none"
+          className="absolute inset-x-0 top-[5%] text-center font-accent text-[4.4rem] leading-none whitespace-nowrap font-black tracking-tight text-primary uppercase select-none"
         >
           {firstName}
         </span>
@@ -197,9 +197,9 @@ function PhotoCard() {
             src={profile.photo}
             alt={`Portrait of ${profile.name}`}
             fetchPriority="high"
-            width={542}
-            height={539}
-            className="absolute inset-x-0 bottom-0 h-auto w-full"
+            width={920}
+            height={1152}
+            className="absolute inset-x-0 top-[10%] h-auto w-full"
           />
         ) : (
           <div
