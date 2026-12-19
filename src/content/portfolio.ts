@@ -1,4 +1,4 @@
-import photoAsset from "@/assets/vedant-silhouette.png.asset.json";
+
 
 // All the text shown on the portfolio lives here.
 // Anything with `placeholder: true` (or wrapped in [square brackets]) is not in the
@@ -14,11 +14,11 @@ export const profile = {
   email: "dandgevedant5@gmail.com",
   linkedin: "https://www.linkedin.com/in/vedant-dandge-481058319",
   linkedinLabel: "linkedin.com/in/vedant-dandge-481058319",
-  github: "https://github.com/dnadgevedant5-cell",
-  githubLabel: "github.com/dnadgevedant5-cell",
+  github: "https://github.com/dandgevedant5-cell",
+githubLabel: "github.com/dandgevedant5-cell",
   role: "Full Stack Developer",
   // Your photo. Set this to null to show a marked placeholder instead.
-  photo: photoAsset.url as string | null,
+photo: "/vedant-silhouette.png",
 };
 
 export const hero = {
