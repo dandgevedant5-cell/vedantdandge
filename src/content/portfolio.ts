@@ -14,6 +14,31 @@ export const profile = {
   linkedinLabel: "linkedin.com/in/vedant-dandge-481058319",
   github: "https://github.com/dnadgevedant5-cell",
   githubLabel: "github.com/dnadgevedant5-cell",
+  role: "Full Stack Developer",
+  // Web address of your photo. While this is null the page shows a marked placeholder.
+  photo: null as string | null,
+};
+
+export const hero = {
+  titleLead: "Building a",
+  titleAccent: "tech future.",
+  intro:
+    "Electronics & Telecommunication Engineering student in Pune, working across full stack development, machine learning and automation.",
+  status: "Third-year B.E. student · Trinity Academy of Engineering",
+  currently: "Campus Ambassador at E-Cell, IIT Bombay",
+  chips: ["Python · C++", "Generative AI", "SQL · Git", "HTML · CSS"],
+  stats: [
+    { value: "8.41", suffix: "", label: "CGPA", detail: "Out of 10 · SPPU" },
+    { value: "2", suffix: "×", label: "Smart India Hackathon", detail: "Member 2025 · Leader 2026" },
+    { value: "4", suffix: "", label: "Languages spoken", detail: "English, Hindi, Marathi, German" },
+  ],
+  ticker: [
+    "Full Stack Development",
+    "Python & Software Development",
+    "Web Development & Automation",
+    "Pune, India",
+  ],
+  statements: ["Building a tech future", "Full Stack Developer", "Pune, India"],
 };
 
 export const about = {
@@ -223,4 +248,37 @@ export const projects: Project[] = [
 export const certifications: string[] = [
   "Digital Marketing Internship — Edwise International, Pune",
   "Basics of AI-ML",
+];
+
+export const education: ExperienceItem = {
+  role: "B.E. Electronics & Telecommunication Engineering",
+  company: "Trinity Academy of Engineering · Savitribai Phule Pune University",
+  dates: { text: "2024 – 2028" },
+  location: "Pune, Maharashtra",
+  bullets: [{ text: "Currently in third year with a CGPA of 8.41 / 10." }],
+};
+
+export const recognition: { tag: string; title: string; detail: Text }[] = [
+  {
+    tag: "Smart India Hackathon 2026",
+    title: "Team Leader",
+    detail: {
+      text: "Led a six-member team on a problem statement about skill development, employment outcomes and skill gaps.",
+    },
+  },
+  {
+    tag: "Smart India Hackathon 2025",
+    title: "Team Member",
+    detail: { text: "Took part as a team member before stepping up to lead in 2026." },
+  },
+  {
+    tag: "IEEE International Conference",
+    title: "Co-ordinator",
+    detail: { text: "Co-ordinator at the IEEE International Conference hosted at my college." },
+  },
+  {
+    tag: "Open Source Connect India 2026",
+    title: "Contributor",
+    detail: { text: "[Add what you contributed]", placeholder: true },
+  },
 ];
