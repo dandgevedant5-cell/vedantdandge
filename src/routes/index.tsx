@@ -11,11 +11,9 @@ import {
   Mail,
   MapPin,
   Menu,
-  Moon,
   Radio,
   Send,
   Sparkles,
-  Sun,
   Trophy,
   X,
 } from "lucide-react";
@@ -93,29 +91,6 @@ function Monogram({ className }: { className?: string }) {
   );
 }
 
-function ThemeToggle() {
-  const toggle = () => {
-    const dark = document.documentElement.classList.toggle("dark");
-    try {
-      localStorage.setItem("theme", dark ? "dark" : "light");
-    } catch {
-      // Private browsing can block saving; the look still changes for this visit.
-    }
-  };
-
-  return (
-    <button
-      type="button"
-      onClick={toggle}
-      aria-label="Switch between light and dark look"
-      className="inline-flex size-9 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
-    >
-      <Moon className="size-4 dark:hidden" />
-      <Sun className="hidden size-4 dark:block" />
-    </button>
-  );
-}
-
 function Nav() {
   const [open, setOpen] = useState(false);
 
@@ -143,7 +118,6 @@ function Nav() {
             ))}
           </ul>
           <div className="flex items-center gap-2">
-            <ThemeToggle />
             <a
               href="#contact"
               className="inline-flex h-9 items-center gap-1.5 rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
@@ -284,10 +258,10 @@ function Hero() {
               <p className="mt-8 font-mono text-sm tracking-wider text-muted-foreground uppercase">
                 {profile.name} — {profile.role}
               </p>
-              <h1 className="mt-3 text-5xl leading-[1.02] font-bold tracking-tight text-foreground sm:text-6xl md:text-7xl">
+              <h1 className="mt-3 text-5xl leading-[1.02] font-bold tracking-tight text-primary sm:text-6xl md:text-7xl">
                 {hero.titleLead}
                 <br />
-                <em className="font-accent font-normal text-primary">{hero.titleAccent}</em>
+                <em className="font-accent font-normal">{hero.titleAccent}</em>
               </h1>
             </Reveal>
             <Reveal delay={240}>
