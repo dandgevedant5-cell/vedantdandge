@@ -188,7 +188,7 @@ function PhotoCard() {
       <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem]">
         <span
           aria-hidden
-          className="absolute inset-x-0 top-[11%] text-center font-accent text-[4.4rem] leading-none whitespace-nowrap font-black tracking-tight text-primary/25 uppercase select-none"
+          className="absolute inset-x-0 top-[11%] text-center font-accent text-[4.4rem] leading-none whitespace-nowrap font-black tracking-tight text-primary/40 uppercase select-none"
         >
           {firstName}
         </span>
@@ -197,9 +197,9 @@ function PhotoCard() {
             src={profile.photo}
             alt={`Portrait of ${profile.name}`}
             fetchPriority="high"
-            width={1372}
-            height={1200}
-            className="absolute inset-x-0 top-[27%] bottom-0 h-[73%] w-full rounded-[1.25rem] object-cover"
+            width={542}
+            height={539}
+            className="absolute inset-x-0 bottom-0 h-auto w-full"
           />
         ) : (
           <div
